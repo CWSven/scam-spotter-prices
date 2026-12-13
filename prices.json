@@ -1,59 +1,71 @@
 {
   "format": 1,
-  "updated": "2026-10-14",
+  "updated": "2026-12-12",
   "about": "Lowest believable asking prices (USD) for used items often faked in marketplace scams, by model where it matters. Used by the Scam Spotter browser extension. Listings priced below these get a warning sign. Updated weekly from public used-price research; no eBay or Facebook data.",
   "items": [
     {
+      "keywords": "iphone 18 pro max",
+      "min": 590
+    },
+    {
+      "keywords": "iphone 18 pro",
+      "min": 540
+    },
+    {
+      "keywords": "iphone duo",
+      "min": 900
+    },
+    {
       "keywords": "iphone 17 pro max 256gb",
-      "min": 750
-    },
-    {
-      "keywords": "iphone 17 pro max 512gb",
-      "min": 830
-    },
-    {
-      "keywords": "iphone 17 pro max 1tb",
-      "min": 920
-    },
-    {
-      "keywords": "iphone 17 pro max 2tb",
-      "min": 1010
-    },
-    {
-      "keywords": "iphone 17 pro max",
-      "min": 750
-    },
-    {
-      "keywords": "iphone 17 pro 256gb",
-      "min": 650
-    },
-    {
-      "keywords": "iphone 17 pro 512gb",
-      "min": 720
-    },
-    {
-      "keywords": "iphone 17 pro 1tb",
-      "min": 790
-    },
-    {
-      "keywords": "iphone 17 pro",
-      "min": 650
-    },
-    {
-      "keywords": "iphone air 256gb",
-      "min": 500
-    },
-    {
-      "keywords": "iphone air 512gb",
-      "min": 550
-    },
-    {
-      "keywords": "iphone air 1tb",
       "min": 610
     },
     {
+      "keywords": "iphone 17 pro max 512gb",
+      "min": 680
+    },
+    {
+      "keywords": "iphone 17 pro max 1tb",
+      "min": 750
+    },
+    {
+      "keywords": "iphone 17 pro max 2tb",
+      "min": 820
+    },
+    {
+      "keywords": "iphone 17 pro max",
+      "min": 610
+    },
+    {
+      "keywords": "iphone 17 pro 256gb",
+      "min": 530
+    },
+    {
+      "keywords": "iphone 17 pro 512gb",
+      "min": 590
+    },
+    {
+      "keywords": "iphone 17 pro 1tb",
+      "min": 640
+    },
+    {
+      "keywords": "iphone 17 pro",
+      "min": 530
+    },
+    {
+      "keywords": "iphone air 256gb",
+      "min": 420
+    },
+    {
+      "keywords": "iphone air 512gb",
+      "min": 460
+    },
+    {
+      "keywords": "iphone air 1tb",
+      "min": 510
+    },
+    {
       "keywords": "iphone air",
-      "min": 500
+      "min": 420
     },
     {
       "keywords": "iphone 17 256gb",
@@ -69,71 +81,71 @@
     },
     {
       "keywords": "iphone 16 pro max 256gb",
-      "min": 550
+      "min": 440
     },
     {
       "keywords": "iphone 16 pro max 512gb",
-      "min": 600
+      "min": 480
     },
     {
       "keywords": "iphone 16 pro max 1tb",
-      "min": 670
+      "min": 540
     },
     {
       "keywords": "iphone 16 pro max",
-      "min": 550
+      "min": 440
     },
     {
       "keywords": "iphone 16 pro 128gb",
-      "min": 450
+      "min": 360
     },
     {
       "keywords": "iphone 16 pro 256gb",
-      "min": 500
+      "min": 400
     },
     {
       "keywords": "iphone 16 pro 512gb",
-      "min": 550
+      "min": 440
     },
     {
       "keywords": "iphone 16 pro 1tb",
-      "min": 610
+      "min": 490
     },
     {
       "keywords": "iphone 16 pro",
-      "min": 450
+      "min": 360
     },
     {
       "keywords": "iphone 16 plus 128gb",
-      "min": 380
+      "min": 320
     },
     {
       "keywords": "iphone 16 plus 256gb",
-      "min": 420
+      "min": 350
     },
     {
       "keywords": "iphone 16 plus 512gb",
-      "min": 460
+      "min": 390
     },
     {
       "keywords": "iphone 16 plus",
-      "min": 380
+      "min": 320
     },
     {
       "keywords": "iphone 16e 128gb",
-      "min": 280
+      "min": 210
     },
     {
       "keywords": "iphone 16e 256gb",
-      "min": 310
+      "min": 230
     },
     {
       "keywords": "iphone 16e 512gb",
-      "min": 340
+      "min": 260
     },
     {
       "keywords": "iphone 16e",
-      "min": 280
+      "min": 210
     },
     {
       "keywords": "iphone 16 128gb",
@@ -153,111 +165,111 @@
     },
     {
       "keywords": "iphone 15 pro max 256gb",
-      "min": 420
+      "min": 340
     },
     {
       "keywords": "iphone 15 pro max 512gb",
-      "min": 460
-    },
-    {
-      "keywords": "iphone 15 pro max 1tb",
-      "min": 510
-    },
-    {
-      "keywords": "iphone 15 pro max",
-      "min": 420
-    },
-    {
-      "keywords": "iphone 15 pro 128gb",
-      "min": 350
-    },
-    {
-      "keywords": "iphone 15 pro 256gb",
-      "min": 390
-    },
-    {
-      "keywords": "iphone 15 pro 512gb",
-      "min": 430
-    },
-    {
-      "keywords": "iphone 15 pro 1tb",
-      "min": 470
-    },
-    {
-      "keywords": "iphone 15 pro",
-      "min": 350
-    },
-    {
-      "keywords": "iphone 15 plus 128gb",
-      "min": 300
-    },
-    {
-      "keywords": "iphone 15 plus 256gb",
-      "min": 330
-    },
-    {
-      "keywords": "iphone 15 plus 512gb",
       "min": 370
     },
     {
-      "keywords": "iphone 15 plus",
+      "keywords": "iphone 15 pro max 1tb",
+      "min": 410
+    },
+    {
+      "keywords": "iphone 15 pro max",
+      "min": 340
+    },
+    {
+      "keywords": "iphone 15 pro 128gb",
+      "min": 280
+    },
+    {
+      "keywords": "iphone 15 pro 256gb",
+      "min": 310
+    },
+    {
+      "keywords": "iphone 15 pro 512gb",
+      "min": 340
+    },
+    {
+      "keywords": "iphone 15 pro 1tb",
+      "min": 380
+    },
+    {
+      "keywords": "iphone 15 pro",
+      "min": 280
+    },
+    {
+      "keywords": "iphone 15 plus 128gb",
+      "min": 240
+    },
+    {
+      "keywords": "iphone 15 plus 256gb",
+      "min": 260
+    },
+    {
+      "keywords": "iphone 15 plus 512gb",
       "min": 300
+    },
+    {
+      "keywords": "iphone 15 plus",
+      "min": 240
     },
     {
       "keywords": "iphone 15 128gb",
-      "min": 260
+      "min": 220
     },
     {
       "keywords": "iphone 15 256gb",
-      "min": 290
+      "min": 250
     },
     {
       "keywords": "iphone 15 512gb",
-      "min": 320
+      "min": 270
     },
     {
       "keywords": "iphone 15",
-      "min": 260
+      "min": 220
     },
     {
       "keywords": "iphone 14 pro max 128gb",
-      "min": 320
+      "min": 260
     },
     {
       "keywords": "iphone 14 pro max 256gb",
-      "min": 350
+      "min": 280
     },
     {
       "keywords": "iphone 14 pro max 512gb",
-      "min": 390
-    },
-    {
-      "keywords": "iphone 14 pro max 1tb",
-      "min": 430
-    },
-    {
-      "keywords": "iphone 14 pro max",
       "min": 320
     },
     {
+      "keywords": "iphone 14 pro max 1tb",
+      "min": 350
+    },
+    {
+      "keywords": "iphone 14 pro max",
+      "min": 260
+    },
+    {
       "keywords": "iphone 14 pro 128gb",
-      "min": 270
+      "min": 210
     },
     {
       "keywords": "iphone 14 pro 256gb",
-      "min": 300
+      "min": 230
     },
     {
       "keywords": "iphone 14 pro 512gb",
-      "min": 330
+      "min": 260
     },
     {
       "keywords": "iphone 14 pro 1tb",
-      "min": 360
+      "min": 280
     },
     {
       "keywords": "iphone 14 pro",
-      "min": 270
+      "min": 210
     },
     {
       "keywords": "iphone 14 plus 128gb",
@@ -277,59 +289,59 @@
     },
     {
       "keywords": "iphone 14 128gb",
-      "min": 190
+      "min": 170
     },
     {
       "keywords": "iphone 14 256gb",
-      "min": 210
-    },
-    {
-      "keywords": "iphone 14 512gb",
-      "min": 230
-    },
-    {
-      "keywords": "iphone 14",
       "min": 190
     },
     {
+      "keywords": "iphone 14 512gb",
+      "min": 210
+    },
+    {
+      "keywords": "iphone 14",
+      "min": 170
+    },
+    {
       "keywords": "iphone 13 pro max 128gb",
-      "min": 250
+      "min": 210
     },
     {
       "keywords": "iphone 13 pro max 256gb",
-      "min": 275
-    },
-    {
-      "keywords": "iphone 13 pro max 512gb",
-      "min": 305
-    },
-    {
-      "keywords": "iphone 13 pro max 1tb",
-      "min": 340
-    },
-    {
-      "keywords": "iphone 13 pro max",
-      "min": 250
-    },
-    {
-      "keywords": "iphone 13 pro 128gb",
-      "min": 210
-    },
-    {
-      "keywords": "iphone 13 pro 256gb",
       "min": 230
     },
     {
+      "keywords": "iphone 13 pro max 512gb",
+      "min": 260
+    },
+    {
+      "keywords": "iphone 13 pro max 1tb",
+      "min": 290
+    },
+    {
+      "keywords": "iphone 13 pro max",
+      "min": 210
+    },
+    {
+      "keywords": "iphone 13 pro 128gb",
+      "min": 170
+    },
+    {
+      "keywords": "iphone 13 pro 256gb",
+      "min": 190
+    },
+    {
       "keywords": "iphone 13 pro 512gb",
-      "min": 255
+      "min": 210
     },
     {
       "keywords": "iphone 13 pro 1tb",
-      "min": 285
+      "min": 230
     },
     {
       "keywords": "iphone 13 pro",
-      "min": 210
+      "min": 170
     },
     {
       "keywords": "iphone 13 mini 128gb",
@@ -569,31 +581,31 @@
     },
     {
       "keywords": "galaxy s26 ultra 256gb",
-      "min": 800
+      "min": 490
     },
     {
       "keywords": "galaxy s26 ultra 512gb",
-      "min": 880
+      "min": 540
     },
     {
       "keywords": "galaxy s26 ultra 1tb",
-      "min": 980
+      "min": 600
     },
     {
       "keywords": "galaxy s26 ultra",
-      "min": 800
+      "min": 490
     },
     {
       "keywords": "galaxy s26 plus 256gb",
-      "min": 600
+      "min": 410
     },
     {
       "keywords": "galaxy s26 plus 512gb",
-      "min": 660
+      "min": 450
     },
     {
       "keywords": "galaxy s26 plus",
-      "min": 600
+      "min": 410
     },
     {
       "keywords": "galaxy s26 edge 256gb",
@@ -609,151 +621,151 @@
     },
     {
       "keywords": "galaxy s26 256gb",
-      "min": 520
-    },
-    {
-      "keywords": "galaxy s26 512gb",
-      "min": 570
-    },
-    {
-      "keywords": "galaxy s26",
-      "min": 520
-    },
-    {
-      "keywords": "galaxy s25 ultra 256gb",
-      "min": 600
-    },
-    {
-      "keywords": "galaxy s25 ultra 512gb",
-      "min": 660
-    },
-    {
-      "keywords": "galaxy s25 ultra 1tb",
-      "min": 730
-    },
-    {
-      "keywords": "galaxy s25 ultra",
-      "min": 600
-    },
-    {
-      "keywords": "galaxy s25 plus 256gb",
-      "min": 480
-    },
-    {
-      "keywords": "galaxy s25 plus 512gb",
-      "min": 530
-    },
-    {
-      "keywords": "galaxy s25 plus",
-      "min": 480
-    },
-    {
-      "keywords": "galaxy s25 edge 256gb",
-      "min": 450
-    },
-    {
-      "keywords": "galaxy s25 edge 512gb",
-      "min": 500
-    },
-    {
-      "keywords": "galaxy s25 edge",
-      "min": 450
-    },
-    {
-      "keywords": "galaxy s25 fe",
-      "min": 300
-    },
-    {
-      "keywords": "galaxy s25 128gb",
-      "min": 380
-    },
-    {
-      "keywords": "galaxy s25 256gb",
-      "min": 420
-    },
-    {
-      "keywords": "galaxy s25 512gb",
-      "min": 460
-    },
-    {
-      "keywords": "galaxy s25",
-      "min": 380
-    },
-    {
-      "keywords": "galaxy s24 ultra 256gb",
-      "min": 450
-    },
-    {
-      "keywords": "galaxy s24 ultra 512gb",
-      "min": 500
-    },
-    {
-      "keywords": "galaxy s24 ultra 1tb",
-      "min": 550
-    },
-    {
-      "keywords": "galaxy s24 ultra",
-      "min": 450
-    },
-    {
-      "keywords": "galaxy s24 plus 256gb",
-      "min": 350
-    },
-    {
-      "keywords": "galaxy s24 plus 512gb",
-      "min": 390
-    },
-    {
-      "keywords": "galaxy s24 plus",
-      "min": 350
-    },
-    {
-      "keywords": "galaxy s24 fe",
-      "min": 230
-    },
-    {
-      "keywords": "galaxy s24 128gb",
-      "min": 280
-    },
-    {
-      "keywords": "galaxy s24 256gb",
-      "min": 310
-    },
-    {
-      "keywords": "galaxy s24 512gb",
-      "min": 340
-    },
-    {
-      "keywords": "galaxy s24",
-      "min": 280
-    },
-    {
-      "keywords": "galaxy s23 ultra 256gb",
-      "min": 330
-    },
-    {
-      "keywords": "galaxy s23 ultra 512gb",
       "min": 360
     },
     {
-      "keywords": "galaxy s23 ultra 1tb",
-      "min": 400
+      "keywords": "galaxy s26 512gb",
+      "min": 390
     },
     {
-      "keywords": "galaxy s23 ultra",
+      "keywords": "galaxy s26",
+      "min": 360
+    },
+    {
+      "keywords": "galaxy s25 ultra 256gb",
+      "min": 420
+    },
+    {
+      "keywords": "galaxy s25 ultra 512gb",
+      "min": 460
+    },
+    {
+      "keywords": "galaxy s25 ultra 1tb",
+      "min": 510
+    },
+    {
+      "keywords": "galaxy s25 ultra",
+      "min": 420
+    },
+    {
+      "keywords": "galaxy s25 plus 256gb",
+      "min": 320
+    },
+    {
+      "keywords": "galaxy s25 plus 512gb",
+      "min": 350
+    },
+    {
+      "keywords": "galaxy s25 plus",
+      "min": 320
+    },
+    {
+      "keywords": "galaxy s25 edge 256gb",
+      "min": 300
+    },
+    {
+      "keywords": "galaxy s25 edge 512gb",
       "min": 330
     },
     {
-      "keywords": "galaxy s23 plus 256gb",
-      "min": 260
+      "keywords": "galaxy s25 edge",
+      "min": 300
     },
     {
-      "keywords": "galaxy s23 plus 512gb",
+      "keywords": "galaxy s25 fe",
+      "min": 210
+    },
+    {
+      "keywords": "galaxy s25 128gb",
+      "min": 280
+    },
+    {
+      "keywords": "galaxy s25 256gb",
+      "min": 310
+    },
+    {
+      "keywords": "galaxy s25 512gb",
+      "min": 340
+    },
+    {
+      "keywords": "galaxy s25",
+      "min": 280
+    },
+    {
+      "keywords": "galaxy s24 ultra 256gb",
+      "min": 310
+    },
+    {
+      "keywords": "galaxy s24 ultra 512gb",
+      "min": 340
+    },
+    {
+      "keywords": "galaxy s24 ultra 1tb",
+      "min": 380
+    },
+    {
+      "keywords": "galaxy s24 ultra",
+      "min": 310
+    },
+    {
+      "keywords": "galaxy s24 plus 256gb",
+      "min": 270
+    },
+    {
+      "keywords": "galaxy s24 plus 512gb",
+      "min": 300
+    },
+    {
+      "keywords": "galaxy s24 plus",
+      "min": 270
+    },
+    {
+      "keywords": "galaxy s24 fe",
+      "min": 200
+    },
+    {
+      "keywords": "galaxy s24 128gb",
+      "min": 220
+    },
+    {
+      "keywords": "galaxy s24 256gb",
+      "min": 240
+    },
+    {
+      "keywords": "galaxy s24 512gb",
+      "min": 270
+    },
+    {
+      "keywords": "galaxy s24",
+      "min": 220
+    },
+    {
+      "keywords": "galaxy s23 ultra 256gb",
       "min": 290
     },
     {
+      "keywords": "galaxy s23 ultra 512gb",
+      "min": 320
+    },
+    {
+      "keywords": "galaxy s23 ultra 1tb",
+      "min": 350
+    },
+    {
+      "keywords": "galaxy s23 ultra",
+      "min": 290
+    },
+    {
+      "keywords": "galaxy s23 plus 256gb",
+      "min": 200
+    },
+    {
+      "keywords": "galaxy s23 plus 512gb",
+      "min": 220
+    },
+    {
       "keywords": "galaxy s23 plus",
-      "min": 260
+      "min": 200
     },
     {
       "keywords": "galaxy s23 fe",
@@ -761,19 +773,19 @@
     },
     {
       "keywords": "galaxy s23 128gb",
-      "min": 200
+      "min": 170
     },
     {
       "keywords": "galaxy s23 256gb",
-      "min": 220
+      "min": 190
     },
     {
       "keywords": "galaxy s23 512gb",
-      "min": 240
+      "min": 200
     },
     {
       "keywords": "galaxy s23",
-      "min": 200
+      "min": 170
     },
     {
       "keywords": "galaxy s22 ultra",
@@ -788,268 +800,304 @@
       "min": 150
     },
     {
-      "keywords": "galaxy fold 7 256gb",
-      "min": 900
-    },
-    {
-      "keywords": "galaxy fold 7 512gb",
-      "min": 990
-    },
-    {
-      "keywords": "galaxy fold 7 1tb",
-      "min": 1100
-    },
-    {
-      "keywords": "galaxy fold 7",
-      "min": 900
-    },
-    {
-      "keywords": "galaxy fold7 256gb",
-      "min": 900
-    },
-    {
-      "keywords": "galaxy fold7 512gb",
-      "min": 990
-    },
-    {
-      "keywords": "galaxy fold7 1tb",
-      "min": 1100
-    },
-    {
-      "keywords": "galaxy fold7",
-      "min": 900
-    },
-    {
-      "keywords": "galaxy fold 6 256gb",
-      "min": 600
-    },
-    {
-      "keywords": "galaxy fold 6 512gb",
-      "min": 660
-    },
-    {
-      "keywords": "galaxy fold 6 1tb",
-      "min": 730
-    },
-    {
-      "keywords": "galaxy fold 6",
-      "min": 600
-    },
-    {
-      "keywords": "galaxy fold6 256gb",
-      "min": 600
-    },
-    {
-      "keywords": "galaxy fold6 512gb",
-      "min": 660
-    },
-    {
-      "keywords": "galaxy fold6 1tb",
-      "min": 730
-    },
-    {
-      "keywords": "galaxy fold6",
-      "min": 600
-    },
-    {
-      "keywords": "galaxy fold 5 256gb",
-      "min": 450
-    },
-    {
-      "keywords": "galaxy fold 5 512gb",
-      "min": 500
-    },
-    {
-      "keywords": "galaxy fold 5 1tb",
-      "min": 550
-    },
-    {
-      "keywords": "galaxy fold 5",
-      "min": 450
-    },
-    {
-      "keywords": "galaxy fold5 256gb",
-      "min": 450
-    },
-    {
-      "keywords": "galaxy fold5 512gb",
-      "min": 500
-    },
-    {
-      "keywords": "galaxy fold5 1tb",
-      "min": 550
-    },
-    {
-      "keywords": "galaxy fold5",
-      "min": 450
-    },
-    {
-      "keywords": "galaxy flip 7 256gb",
-      "min": 500
-    },
-    {
-      "keywords": "galaxy flip 7 512gb",
-      "min": 550
-    },
-    {
-      "keywords": "galaxy flip 7",
-      "min": 500
-    },
-    {
-      "keywords": "galaxy flip7 256gb",
-      "min": 500
-    },
-    {
-      "keywords": "galaxy flip7 512gb",
-      "min": 550
-    },
-    {
-      "keywords": "galaxy flip7",
-      "min": 500
-    },
-    {
-      "keywords": "galaxy flip 6 256gb",
-      "min": 350
-    },
-    {
-      "keywords": "galaxy flip 6 512gb",
-      "min": 390
-    },
-    {
-      "keywords": "galaxy flip 6",
-      "min": 350
-    },
-    {
-      "keywords": "galaxy flip6 256gb",
-      "min": 350
-    },
-    {
-      "keywords": "galaxy flip6 512gb",
-      "min": 390
-    },
-    {
-      "keywords": "galaxy flip6",
-      "min": 350
-    },
-    {
-      "keywords": "galaxy flip 5 256gb",
-      "min": 250
-    },
-    {
-      "keywords": "galaxy flip 5 512gb",
-      "min": 280
-    },
-    {
-      "keywords": "galaxy flip 5",
-      "min": 250
-    },
-    {
-      "keywords": "galaxy flip5 256gb",
-      "min": 250
-    },
-    {
-      "keywords": "galaxy flip5 512gb",
-      "min": 280
-    },
-    {
-      "keywords": "galaxy flip5",
-      "min": 250
-    },
-    {
-      "keywords": "pixel 10 pro fold 256gb",
-      "min": 900
-    },
-    {
-      "keywords": "pixel 10 pro fold 512gb",
-      "min": 990
-    },
-    {
-      "keywords": "pixel 10 pro fold 1tb",
-      "min": 1100
-    },
-    {
-      "keywords": "pixel 10 pro fold",
-      "min": 900
-    },
-    {
-      "keywords": "pixel 10 pro xl 256gb",
-      "min": 650
-    },
-    {
-      "keywords": "pixel 10 pro xl 512gb",
-      "min": 720
-    },
-    {
-      "keywords": "pixel 10 pro xl 1tb",
+      "keywords": "galaxy fold 8 ultra",
       "min": 790
     },
     {
-      "keywords": "pixel 10 pro xl",
-      "min": 650
+      "keywords": "galaxy fold8 ultra",
+      "min": 790
     },
     {
-      "keywords": "pixel 10 pro 128gb",
-      "min": 550
-    },
-    {
-      "keywords": "pixel 10 pro 256gb",
-      "min": 600
-    },
-    {
-      "keywords": "pixel 10 pro 512gb",
-      "min": 670
-    },
-    {
-      "keywords": "pixel 10 pro 1tb",
-      "min": 740
-    },
-    {
-      "keywords": "pixel 10 pro",
-      "min": 550
-    },
-    {
-      "keywords": "pixel 10 128gb",
-      "min": 380
-    },
-    {
-      "keywords": "pixel 10 256gb",
-      "min": 420
-    },
-    {
-      "keywords": "pixel 10",
-      "min": 380
-    },
-    {
-      "keywords": "pixel 9 pro fold 256gb",
-      "min": 650
-    },
-    {
-      "keywords": "pixel 9 pro fold 512gb",
+      "keywords": "galaxy fold 8",
       "min": 720
     },
     {
-      "keywords": "pixel 9 pro fold",
-      "min": 650
+      "keywords": "galaxy fold8",
+      "min": 720
     },
     {
-      "keywords": "pixel 9 pro xl 128gb",
-      "min": 480
+      "keywords": "galaxy fold 7 256gb",
+      "min": 520
     },
     {
-      "keywords": "pixel 9 pro xl 256gb",
+      "keywords": "galaxy fold 7 512gb",
+      "min": 570
+    },
+    {
+      "keywords": "galaxy fold 7 1tb",
+      "min": 640
+    },
+    {
+      "keywords": "galaxy fold 7",
+      "min": 520
+    },
+    {
+      "keywords": "galaxy fold7 256gb",
+      "min": 520
+    },
+    {
+      "keywords": "galaxy fold7 512gb",
+      "min": 570
+    },
+    {
+      "keywords": "galaxy fold7 1tb",
+      "min": 640
+    },
+    {
+      "keywords": "galaxy fold7",
+      "min": 520
+    },
+    {
+      "keywords": "galaxy fold 6 256gb",
+      "min": 340
+    },
+    {
+      "keywords": "galaxy fold 6 512gb",
+      "min": 370
+    },
+    {
+      "keywords": "galaxy fold 6 1tb",
+      "min": 410
+    },
+    {
+      "keywords": "galaxy fold 6",
+      "min": 340
+    },
+    {
+      "keywords": "galaxy fold6 256gb",
+      "min": 340
+    },
+    {
+      "keywords": "galaxy fold6 512gb",
+      "min": 370
+    },
+    {
+      "keywords": "galaxy fold6 1tb",
+      "min": 410
+    },
+    {
+      "keywords": "galaxy fold6",
+      "min": 340
+    },
+    {
+      "keywords": "galaxy fold 5 256gb",
+      "min": 290
+    },
+    {
+      "keywords": "galaxy fold 5 512gb",
+      "min": 320
+    },
+    {
+      "keywords": "galaxy fold 5 1tb",
+      "min": 350
+    },
+    {
+      "keywords": "galaxy fold 5",
+      "min": 290
+    },
+    {
+      "keywords": "galaxy fold5 256gb",
+      "min": 290
+    },
+    {
+      "keywords": "galaxy fold5 512gb",
+      "min": 320
+    },
+    {
+      "keywords": "galaxy fold5 1tb",
+      "min": 350
+    },
+    {
+      "keywords": "galaxy fold5",
+      "min": 290
+    },
+    {
+      "keywords": "galaxy flip 8",
+      "min": 420
+    },
+    {
+      "keywords": "galaxy flip8",
+      "min": 420
+    },
+    {
+      "keywords": "galaxy flip 7 256gb",
+      "min": 300
+    },
+    {
+      "keywords": "galaxy flip 7 512gb",
+      "min": 330
+    },
+    {
+      "keywords": "galaxy flip 7",
+      "min": 300
+    },
+    {
+      "keywords": "galaxy flip7 256gb",
+      "min": 300
+    },
+    {
+      "keywords": "galaxy flip7 512gb",
+      "min": 330
+    },
+    {
+      "keywords": "galaxy flip7",
+      "min": 300
+    },
+    {
+      "keywords": "galaxy flip 6 256gb",
+      "min": 230
+    },
+    {
+      "keywords": "galaxy flip 6 512gb",
+      "min": 260
+    },
+    {
+      "keywords": "galaxy flip 6",
+      "min": 230
+    },
+    {
+      "keywords": "galaxy flip6 256gb",
+      "min": 230
+    },
+    {
+      "keywords": "galaxy flip6 512gb",
+      "min": 260
+    },
+    {
+      "keywords": "galaxy flip6",
+      "min": 230
+    },
+    {
+      "keywords": "galaxy flip 5 256gb",
+      "min": 180
+    },
+    {
+      "keywords": "galaxy flip 5 512gb",
+      "min": 200
+    },
+    {
+      "keywords": "galaxy flip 5",
+      "min": 180
+    },
+    {
+      "keywords": "galaxy flip5 256gb",
+      "min": 180
+    },
+    {
+      "keywords": "galaxy flip5 512gb",
+      "min": 200
+    },
+    {
+      "keywords": "galaxy flip5",
+      "min": 180
+    },
+    {
+      "keywords": "pixel 11 pro xl",
       "min": 530
     },
     {
+      "keywords": "pixel 11 pro",
+      "min": 450
+    },
+    {
+      "keywords": "pixel 11",
+      "min": 370
+    },
+    {
+      "keywords": "pixel 10 pro fold 256gb",
+      "min": 510
+    },
+    {
+      "keywords": "pixel 10 pro fold 512gb",
+      "min": 560
+    },
+    {
+      "keywords": "pixel 10 pro fold 1tb",
+      "min": 620
+    },
+    {
+      "keywords": "pixel 10 pro fold",
+      "min": 510
+    },
+    {
+      "keywords": "pixel 10 pro xl 256gb",
+      "min": 410
+    },
+    {
+      "keywords": "pixel 10 pro xl 512gb",
+      "min": 450
+    },
+    {
+      "keywords": "pixel 10 pro xl 1tb",
+      "min": 500
+    },
+    {
+      "keywords": "pixel 10 pro xl",
+      "min": 410
+    },
+    {
+      "keywords": "pixel 10 pro 128gb",
+      "min": 360
+    },
+    {
+      "keywords": "pixel 10 pro 256gb",
+      "min": 390
+    },
+    {
+      "keywords": "pixel 10 pro 512gb",
+      "min": 440
+    },
+    {
+      "keywords": "pixel 10 pro 1tb",
+      "min": 480
+    },
+    {
+      "keywords": "pixel 10 pro",
+      "min": 360
+    },
+    {
+      "keywords": "pixel 10 128gb",
+      "min": 260
+    },
+    {
+      "keywords": "pixel 10 256gb",
+      "min": 290
+    },
+    {
+      "keywords": "pixel 10",
+      "min": 260
+    },
+    {
+      "keywords": "pixel 9 pro fold 256gb",
+      "min": 340
+    },
+    {
+      "keywords": "pixel 9 pro fold 512gb",
+      "min": 380
+    },
+    {
+      "keywords": "pixel 9 pro fold",
+      "min": 340
+    },
+    {
+      "keywords": "pixel 9 pro xl 128gb",
+      "min": 300
+    },
+    {
+      "keywords": "pixel 9 pro xl 256gb",
+      "min": 330
+    },
+    {
       "keywords": "pixel 9 pro xl 512gb",
-      "min": 590
+      "min": 370
     },
     {
       "keywords": "pixel 9 pro xl 1tb",
-      "min": 650
+      "min": 410
     },
     {
       "keywords": "pixel 9 pro xl",
-      "min": 480
+      "min": 300
     },
     {
       "keywords": "pixel 9 pro 128gb",
